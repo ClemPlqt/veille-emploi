@@ -64,7 +64,8 @@ def http(url, data=None, headers=None, retries=2):
 
 # ---------------------------------------------------------------- France Travail
 def france_travail():
-    cid, secret = os.environ.get("FT_CLIENT_ID"), os.environ.get("FT_CLIENT_SECRET")
+    cid = (os.environ.get("FT_CLIENT_ID") or "").strip()
+    secret = (os.environ.get("FT_CLIENT_SECRET") or "").strip()
     if not cid or not secret:
         ERRORS.append("France Travail : identifiants absents (secrets FT_CLIENT_ID / FT_CLIENT_SECRET)")
         return []
