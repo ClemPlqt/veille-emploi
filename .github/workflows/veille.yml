@@ -1,0 +1,37 @@
+name: Collecte des offres
+
+on:
+  schedule:
+    # toutes les 30 minutes (GitHub peut décaler ou sauter des passages aux heures chargées)
+    - cron: "7,37 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collecte
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collecter
+        env:
+          FT_CLIENT_ID: ${{ secrets.FT_CLIENT_ID }}
+          FT_CLIENT_SECRET: ${{ secrets.FT_CLIENT_SECRET }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python collect.py
+      - name: Enregistrer les résultats
+        run: |
+          git config user.name "veille-bot"
+          git config user.email "veille-bot@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || git commit -m "Collecte $(date -u +'%Y-%m-%d %H:%M')"
+          git push
