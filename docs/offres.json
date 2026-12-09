@@ -1,14 +1,365 @@
 {
- "genere_le": "2026-12-08T15:50:11+00:00",
- "nb_offres": 95,
+ "genere_le": "2026-12-09T01:49:45+00:00",
+ "nb_offres": 112,
  "erreurs": [
-  "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}",
-  "HelloWork : https://www.hellowork.com/fr-fr/emploi/mot-cle_art-handler-ville_paris-75000.html HTTP 404",
-  "HelloWork : https://www.hellowork.com/fr-fr/emploi/mot-cle_monteur-exposition-ville_paris-75000.html HTTP 404",
-  "HelloWork : https://www.hellowork.com/fr-fr/emploi/mot-cle_peintre-decorateur-ville_paris-75000.html HTTP 404",
-  "HelloWork : https://www.hellowork.com/fr-fr/emploi/mot-cle_technicien-audiovisuel-ville_paris-75000.html HTTP 404"
+  "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
  ],
  "offres": [
+  {
+   "id": "hellowork-86287702",
+   "source": "HelloWork",
+   "titre": "Technicien Audiovisuel Polyvalent son - Vidéo - Permis PL H/F",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86287702.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "vidéo",
+    "polyvalent",
+    "technicien"
+   ],
+   "score": 7,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-86041793",
+   "source": "HelloWork",
+   "titre": "Technicien Audiovisuel Polyvalent son - Vidéo - Permis Poids Lourd H/F Seproduction",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86041793.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "vidéo",
+    "polyvalent",
+    "technicien"
+   ],
+   "score": 7,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-86222538",
+   "source": "HelloWork",
+   "titre": "Régisseur Polyvalent Spécialisé en son - Epinay-Sur-Seine H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86222538.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur",
+    "polyvalent"
+   ],
+   "score": 6,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-79265502",
+   "source": "HelloWork",
+   "titre": "Technicien Audiovisuel Specialisé Video H/F TalentDigger",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/79265502.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "vidéo",
+    "technicien"
+   ],
+   "score": 5,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-79754424",
+   "source": "HelloWork",
+   "titre": "Régisseur Technique & Opérationnel H/F Eiffage Énergie Systèmes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/79754424.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-85172425",
+   "source": "HelloWork",
+   "titre": "Régisseur Technique et Bâtiment Cdl - Montreuil H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85172425.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-86222667",
+   "source": "HelloWork",
+   "titre": "Régisseur Technique et son - Suresnes H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86222667.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-86222614",
+   "source": "HelloWork",
+   "titre": "Régisseur Loges et Entretien des Locaux - Accueil des Artistes Saison Culturelle H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86222614.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-85124628",
+   "source": "HelloWork",
+   "titre": "Régisseur Technique et Bâtiment Cdl - Montreuil H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85124628.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-86120615",
+   "source": "HelloWork",
+   "titre": "Un·e Régisseur·se Principal·e Lumière H/F Points Communs - Nouvelle Scene National",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86120615.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-86127092",
+   "source": "HelloWork",
+   "titre": "Assistant Administratif et Régisseur Suppléant - Mairie de Beynes H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86127092.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-85092171",
+   "source": "HelloWork",
+   "titre": "Technicien Audiovisuel H/F SNEF",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85092171.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-75164794",
+   "source": "HelloWork",
+   "titre": "Technicien Audiovisuel Confirmé H/F TalentDigger",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/75164794.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-86011006",
+   "source": "HelloWork",
+   "titre": "Technicien Audiovisuel - IT H/F UP' RECRUT Palaiseau",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86011006.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-79265449",
+   "source": "HelloWork",
+   "titre": "Technicien Audiovisuel Specialisé son H/F TalentDigger",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/79265449.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-85703921",
+   "source": "HelloWork",
+   "titre": "Technicien Audiovisuel H/F Gitec",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85703921.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-80368742",
+   "source": "HelloWork",
+   "titre": "Technicien Audiovisuel Crestron - Extron H/F TalentDigger",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/80368742.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
   {
    "id": "hellowork-86277861",
    "source": "HelloWork",
@@ -818,27 +1169,6 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "profilculture-502392",
-   "source": "ProfilCulture",
-   "titre": "Chef.fe de projet production audiovisuelle – photo & vidéo Couloir 3 | Agence de production audiovisuelle Levallois-Perret (92) Audiovisuel CDI 1er février 2027 27/11/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/chef-projet-production-audiovisuelle-photo-amp-video-502392.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel",
-    "vidéo"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
    "id": "hellowork-86260619",
    "source": "HelloWork",
    "titre": "Regisseur Audio Senior H/F Actual group",
@@ -1536,6 +1866,27 @@
    "salaire_annuel_est": null,
    "motifs": [
     "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "profilculture-502392",
+   "source": "ProfilCulture",
+   "titre": "Chef.fe de projet production audiovisuelle – photo & vidéo Couloir 3 | Agence de production audiovisuelle Levallois-Perret (92) Audiovisuel CDI 1er février 2027 27/11/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/chef-projet-production-audiovisuelle-photo-amp-video-502392.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "vidéo"
    ],
    "score": 4,
    "premiere_detection": "2026-12-08T15:50:11+00:00"
