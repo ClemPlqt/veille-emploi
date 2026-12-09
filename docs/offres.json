@@ -1,10 +1,131 @@
 {
- "genere_le": "2026-12-09T01:49:45+00:00",
- "nb_offres": 112,
+ "genere_le": "2026-12-09T14:43:32+00:00",
+ "nb_offres": 118,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
  ],
  "offres": [
+  {
+   "id": "hellowork-85929322",
+   "source": "HelloWork",
+   "titre": "CDI - Head Of Collection Development & Industrialization H/F Chanel",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85929322.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "collection"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T14:43:32+00:00"
+  },
+  {
+   "id": "hellowork-86320218",
+   "source": "HelloWork",
+   "titre": "Visual Merchandiser Paris J Fr H/F Dolce Gabbana",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86320218.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "merchandiser"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T14:43:32+00:00"
+  },
+  {
+   "id": "hellowork-86314560",
+   "source": "HelloWork",
+   "titre": "Régisseur Principal Plateau H/F Théâtre des Quartiers d'Ivry",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86314560.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T14:43:32+00:00"
+  },
+  {
+   "id": "hellowork-86322977",
+   "source": "HelloWork",
+   "titre": "Régisseur Technique du Pôle Culturel - Grand Paris Sud est Avenir T11 H/F Etablissements publics de coopération intercommunale",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86322977.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T14:43:32+00:00"
+  },
+  {
+   "id": "hellowork-86319756",
+   "source": "HelloWork",
+   "titre": "Technicien Audiovisuel H/F Audio Visual Services Corporation Sarl",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86319756.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T14:43:32+00:00"
+  },
+  {
+   "id": "hellowork-86318705",
+   "source": "HelloWork",
+   "titre": "Poseur - Poseuse d'Adhésifs H/F Dubois Menuiserie",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86318705.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "adhésif"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-09T14:43:32+00:00"
+  },
   {
    "id": "hellowork-86287702",
    "source": "HelloWork",
@@ -195,46 +316,6 @@
    "premiere_detection": "2026-12-09T01:49:45+00:00"
   },
   {
-   "id": "hellowork-86120615",
-   "source": "HelloWork",
-   "titre": "Un·e Régisseur·se Principal·e Lumière H/F Points Communs - Nouvelle Scene National",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86120615.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-09T01:49:45+00:00"
-  },
-  {
-   "id": "hellowork-86127092",
-   "source": "HelloWork",
-   "titre": "Assistant Administratif et Régisseur Suppléant - Mairie de Beynes H/F Communes",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86127092.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-09T01:49:45+00:00"
-  },
-  {
    "id": "hellowork-85092171",
    "source": "HelloWork",
    "titre": "Technicien Audiovisuel H/F SNEF",
@@ -356,6 +437,46 @@
    "motifs": [
     "audiovisuel",
     "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-86120615",
+   "source": "HelloWork",
+   "titre": "Un·e Régisseur·se Principal·e Lumière H/F Points Communs - Nouvelle Scene National",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86120615.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-86127092",
+   "source": "HelloWork",
+   "titre": "Assistant Administratif et Régisseur Suppléant - Mairie de Beynes H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86127092.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
    ],
    "score": 4,
    "premiere_detection": "2026-12-09T01:49:45+00:00"
@@ -1291,26 +1412,6 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-84711935",
-   "source": "HelloWork",
-   "titre": "Debt Collection Expert H/F Coface",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84711935.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "collection"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
    "id": "hellowork-85752911",
    "source": "HelloWork",
    "titre": "CDI - Head Of Collection Development Governance H/F Chanel",
@@ -1671,46 +1772,6 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-83161688",
-   "source": "HelloWork",
-   "titre": "CDD - Visual Merchandiser - Avenue Montaigne H/F Chanel",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/83161688.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "merchandiser"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
-   "id": "hellowork-85255784",
-   "source": "HelloWork",
-   "titre": "Visual Merchandiser - Paris Boulogne H/F Kave Home",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85255784.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "merchandiser"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
    "id": "hellowork-86285015",
    "source": "HelloWork",
    "titre": "Régisseur Senior H/F Manpower France",
@@ -1866,6 +1927,66 @@
    "salaire_annuel_est": null,
    "motifs": [
     "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "hellowork-84711935",
+   "source": "HelloWork",
+   "titre": "Debt Collection Expert H/F Coface",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84711935.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "collection"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "hellowork-83161688",
+   "source": "HelloWork",
+   "titre": "CDD - Visual Merchandiser - Avenue Montaigne H/F Chanel",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/83161688.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "merchandiser"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "hellowork-85255784",
+   "source": "HelloWork",
+   "titre": "Visual Merchandiser - Paris Boulogne H/F Kave Home",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85255784.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "merchandiser"
    ],
    "score": 4,
    "premiere_detection": "2026-12-08T15:50:11+00:00"
