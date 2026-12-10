@@ -1,10 +1,112 @@
 {
- "genere_le": "2026-12-10T05:41:15+00:00",
- "nb_offres": 124,
+ "genere_le": "2026-12-10T22:29:17+00:00",
+ "nb_offres": 129,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
  ],
  "offres": [
+  {
+   "id": "profilculture-503360",
+   "source": "ProfilCulture",
+   "titre": "Chargé.e des ressources humaines & de la paie AIM Motion Spectaculaires Rennes (35) Événementiel Audiovisuel CDI Janvier 2027 10/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/charge-des-ressources-humaines-amp-paie-503360.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "événementiel"
+   ],
+   "score": 5,
+   "premiere_detection": "2026-12-10T22:29:17+00:00"
+  },
+  {
+   "id": "profilculture-498767",
+   "source": "ProfilCulture",
+   "titre": "Responsable communication évènementielle & partenariats médias INA Bry-sur-Marne (94) Audiovisuel CDI Dès que possible 10/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/responsable-communication-evenementielle-amp-partenariats-medias-498767.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "événementiel"
+   ],
+   "score": 5,
+   "premiere_detection": "2026-12-10T22:29:17+00:00"
+  },
+  {
+   "id": "hellowork-86377568",
+   "source": "HelloWork",
+   "titre": "Gestionnaire de Collections Botaniques H/F Ville de Lyon",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86377568.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "collection"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-10T22:29:17+00:00"
+  },
+  {
+   "id": "hellowork-86388911",
+   "source": "HelloWork",
+   "titre": "Régisseur - Régisseuse Adjoint·e Russophone H/F",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86388911.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-10T22:29:17+00:00"
+  },
+  {
+   "id": "profilculture-503374",
+   "source": "ProfilCulture",
+   "titre": "Administrateur·rice L'Armada Productions Saint-Erblon (35) Spectacle vivant Audiovisuel CDI 1er février 2027 10/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/administrateur-rice-503374.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-10T22:29:17+00:00"
+  },
   {
    "id": "hellowork-85338601",
    "source": "HelloWork",
@@ -131,26 +233,6 @@
    "premiere_detection": "2026-12-10T05:41:15+00:00"
   },
   {
-   "id": "hellowork-85929322",
-   "source": "HelloWork",
-   "titre": "CDI - Head Of Collection Development & Industrialization H/F Chanel",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85929322.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "collection"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-09T14:43:32+00:00"
-  },
-  {
    "id": "hellowork-86320218",
    "source": "HelloWork",
    "titre": "Visual Merchandiser Paris J Fr H/F Dolce Gabbana",
@@ -227,6 +309,26 @@
    "motifs": [
     "audiovisuel",
     "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T14:43:32+00:00"
+  },
+  {
+   "id": "hellowork-85929322",
+   "source": "HelloWork",
+   "titre": "CDI - Head Of Collection Development & Industrialization H/F Chanel",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85929322.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "collection"
    ],
    "score": 4,
    "premiere_detection": "2026-12-09T14:43:32+00:00"
@@ -421,26 +523,6 @@
    "premiere_detection": "2026-12-09T01:49:45+00:00"
   },
   {
-   "id": "hellowork-85124628",
-   "source": "HelloWork",
-   "titre": "Régisseur Technique et Bâtiment Cdl - Montreuil H/F Communes",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85124628.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-09T01:49:45+00:00"
-  },
-  {
    "id": "hellowork-85092171",
    "source": "HelloWork",
    "titre": "Technicien Audiovisuel H/F SNEF",
@@ -562,6 +644,26 @@
    "motifs": [
     "audiovisuel",
     "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-85124628",
+   "source": "HelloWork",
+   "titre": "Régisseur Technique et Bâtiment Cdl - Montreuil H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85124628.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
    ],
    "score": 4,
    "premiere_detection": "2026-12-09T01:49:45+00:00"
@@ -1977,46 +2079,6 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-84430177",
-   "source": "HelloWork",
-   "titre": "Adjoint ou Adjointe au Regisseur Comptabilite Deniers H/F Travailler pour Paris",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84430177.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
-   "id": "hellowork-84357855",
-   "source": "HelloWork",
-   "titre": "Regisseur Comptabilite Deniers H/F Travailler pour Paris",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84357855.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
    "id": "hellowork-86265464",
    "source": "HelloWork",
    "titre": "Régisseur - Mairie de Buc H/F Communes",
@@ -2047,6 +2109,46 @@
    "heures": "",
    "publiee": "",
    "url": "https://www.hellowork.com/fr-fr/emplois/85271804.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "hellowork-84430177",
+   "source": "HelloWork",
+   "titre": "Adjoint ou Adjointe au Regisseur Comptabilite Deniers H/F Travailler pour Paris",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84430177.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "hellowork-84357855",
+   "source": "HelloWork",
+   "titre": "Regisseur Comptabilite Deniers H/F Travailler pour Paris",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84357855.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
