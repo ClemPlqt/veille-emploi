@@ -1,10 +1,135 @@
 {
- "genere_le": "2026-12-09T14:43:32+00:00",
- "nb_offres": 118,
+ "genere_le": "2026-12-10T05:41:15+00:00",
+ "nb_offres": 124,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
  ],
  "offres": [
+  {
+   "id": "hellowork-85338601",
+   "source": "HelloWork",
+   "titre": "Poseur d'Adhésif - Signalétique H/F Samsic Interim Rhone Alpes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85338601.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "signalétique",
+    "adhésif"
+   ],
+   "score": 6,
+   "premiere_detection": "2026-12-10T05:41:15+00:00"
+  },
+  {
+   "id": "hellowork-83132068",
+   "source": "HelloWork",
+   "titre": "Poseur - Poseuse d'Enseigne et d'Adhésifs H/F France Travail",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/83132068.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "adhésif",
+    "enseigne"
+   ],
+   "score": 5,
+   "premiere_detection": "2026-12-10T05:41:15+00:00"
+  },
+  {
+   "id": "hellowork-86335995",
+   "source": "HelloWork",
+   "titre": "Technicien Lead Audiovisuel H/F TalentDigger",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86335995.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-10T05:41:15+00:00"
+  },
+  {
+   "id": "hellowork-85213132",
+   "source": "HelloWork",
+   "titre": "Enseigniste Polyvalent - Fabricant-Poseur d'Enseignes H/F YELED",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85213132.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "enseigne",
+    "polyvalent"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-10T05:41:15+00:00"
+  },
+  {
+   "id": "hellowork-86349439",
+   "source": "HelloWork",
+   "titre": "Régisseur de Bâtiments Centraux - Département de Seine-Saint-Denis H/F Conseils départementaux",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86349439.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-10T05:41:15+00:00"
+  },
+  {
+   "id": "hellowork-79916675",
+   "source": "HelloWork",
+   "titre": "Technicien d'Intégration Audiovisuel H/F Eiffage Énergie Systèmes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/79916675.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-10T05:41:15+00:00"
+  },
   {
    "id": "hellowork-85929322",
    "source": "HelloWork",
@@ -700,16 +825,16 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-76338540",
+   "id": "hellowork-86059644",
    "source": "HelloWork",
-   "titre": "Regisseur Audiovisuel H/F TalentDigger",
+   "titre": "Régisseur Audiovisuel H/F Actual Talent",
    "employeur": "",
    "lieu": "",
    "contrat": "",
    "salaire": "",
    "heures": "",
    "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/76338540.html",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86059644.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
@@ -721,16 +846,16 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-86059644",
+   "id": "hellowork-76338540",
    "source": "HelloWork",
-   "titre": "Régisseur Audiovisuel H/F Actual Talent",
+   "titre": "Regisseur Audiovisuel H/F TalentDigger",
    "employeur": "",
    "lieu": "",
    "contrat": "",
    "salaire": "",
    "heures": "",
    "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86059644.html",
+   "url": "https://www.hellowork.com/fr-fr/emplois/76338540.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
@@ -848,28 +973,6 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-82420477",
-   "source": "HelloWork",
-   "titre": "Technicien Audiovisuel Evenementiel H/F TalentDigger",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/82420477.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel",
-    "événementiel",
-    "technicien"
-   ],
-   "score": 6,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
    "id": "hellowork-80909799",
    "source": "HelloWork",
    "titre": "Poseur Adhésif et Signalétique H/F Creation Europeenne Gravures et Empreint",
@@ -975,6 +1078,28 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
+   "id": "hellowork-82420477",
+   "source": "HelloWork",
+   "titre": "Technicien Audiovisuel Evenementiel H/F TalentDigger",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/82420477.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "événementiel",
+    "technicien"
+   ],
+   "score": 6,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
    "id": "profilculture-503194",
    "source": "ProfilCulture",
    "titre": "Coordinateur·ice général·e Urgent Festival de cinéma de Douarnenez - Gouel ar Filmoù Douarnenez Douarnenez (29) Événementiel Audiovisuel CDI Au plus vite Urgent 08/12/26",
@@ -985,48 +1110,6 @@
    "heures": "",
    "publiee": "",
    "url": "https://www.profilculture.com/annonce/coordinateur-ice-general-503194.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel",
-    "événementiel"
-   ],
-   "score": 5,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
-   "id": "profilculture-502146",
-   "source": "ProfilCulture",
-   "titre": "Gestionnaire administratif·ve Lagoona by Novelty Altorf (67) Événementiel Audiovisuel CDI 20/11/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/gestionnaire-administratif-502146.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel",
-    "événementiel"
-   ],
-   "score": 5,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
-   "id": "profilculture-502144",
-   "source": "ProfilCulture",
-   "titre": "Gestionnaire administratif·ve Lagoona by Novelty Mundolsheim (67) Événementiel Audiovisuel CDI 20/11/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/gestionnaire-administratif-502144.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
@@ -1139,6 +1222,48 @@
    "motifs": [
     "installateur",
     "enseigne"
+   ],
+   "score": 5,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "profilculture-502146",
+   "source": "ProfilCulture",
+   "titre": "Gestionnaire administratif·ve Lagoona by Novelty Altorf (67) Événementiel Audiovisuel CDI 20/11/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/gestionnaire-administratif-502146.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "événementiel"
+   ],
+   "score": 5,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "profilculture-502144",
+   "source": "ProfilCulture",
+   "titre": "Gestionnaire administratif·ve Lagoona by Novelty Mundolsheim (67) Événementiel Audiovisuel CDI 20/11/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/gestionnaire-administratif-502144.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "événementiel"
    ],
    "score": 5,
    "premiere_detection": "2026-12-08T15:50:11+00:00"
@@ -1372,6 +1497,26 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
+   "id": "hellowork-83162934",
+   "source": "HelloWork",
+   "titre": "Head Of Invoicing Collection & Recovery Germany H/F Allianz Partners",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/83162934.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "collection"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
    "id": "hellowork-86094322",
    "source": "HelloWork",
    "titre": "Order To Cash Collections Specialist French Speakers H/F Sidel",
@@ -1442,26 +1587,6 @@
    "heures": "",
    "publiee": "",
    "url": "https://www.hellowork.com/fr-fr/emplois/85427285.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "collection"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
-   "id": "hellowork-83162934",
-   "source": "HelloWork",
-   "titre": "Head Of Invoicing Collection & Recovery Germany H/F Allianz Partners",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/83162934.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
@@ -1547,6 +1672,26 @@
    "salaire_annuel_est": null,
    "motifs": [
     "collection"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "hellowork-83161688",
+   "source": "HelloWork",
+   "titre": "CDD - Visual Merchandiser - Avenue Montaigne H/F Chanel",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/83161688.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "merchandiser"
    ],
    "score": 4,
    "premiere_detection": "2026-12-08T15:50:11+00:00"
@@ -1752,26 +1897,6 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-85707105",
-   "source": "HelloWork",
-   "titre": "In-Store Visual Merchandiser - Paris F - M H/F Moncler",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85707105.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "merchandiser"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
    "id": "hellowork-86285015",
    "source": "HelloWork",
    "titre": "Régisseur Senior H/F Manpower France",
@@ -1932,6 +2057,26 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
+   "id": "hellowork-85707105",
+   "source": "HelloWork",
+   "titre": "In-Store Visual Merchandiser - Paris F - M H/F Moncler",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85707105.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "merchandiser"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
    "id": "hellowork-84711935",
    "source": "HelloWork",
    "titre": "Debt Collection Expert H/F Coface",
@@ -1947,26 +2092,6 @@
    "salaire_annuel_est": null,
    "motifs": [
     "collection"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
-   "id": "hellowork-83161688",
-   "source": "HelloWork",
-   "titre": "CDD - Visual Merchandiser - Avenue Montaigne H/F Chanel",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/83161688.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "merchandiser"
    ],
    "score": 4,
    "premiere_detection": "2026-12-08T15:50:11+00:00"
