@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-10T22:29:17+00:00",
+ "genere_le": "2026-12-11T11:47:14+00:00",
  "nb_offres": 129,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
@@ -523,6 +523,26 @@
    "premiere_detection": "2026-12-09T01:49:45+00:00"
   },
   {
+   "id": "hellowork-85124628",
+   "source": "HelloWork",
+   "titre": "Régisseur Technique et Bâtiment Cdl - Montreuil H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85124628.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
    "id": "hellowork-85092171",
    "source": "HelloWork",
    "titre": "Technicien Audiovisuel H/F SNEF",
@@ -644,26 +664,6 @@
    "motifs": [
     "audiovisuel",
     "technicien"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-09T01:49:45+00:00"
-  },
-  {
-   "id": "hellowork-85124628",
-   "source": "HelloWork",
-   "titre": "Régisseur Technique et Bâtiment Cdl - Montreuil H/F Communes",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85124628.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
    ],
    "score": 4,
    "premiere_detection": "2026-12-09T01:49:45+00:00"
@@ -927,16 +927,16 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-86059644",
+   "id": "hellowork-76338540",
    "source": "HelloWork",
-   "titre": "Régisseur Audiovisuel H/F Actual Talent",
+   "titre": "Regisseur Audiovisuel H/F TalentDigger",
    "employeur": "",
    "lieu": "",
    "contrat": "",
    "salaire": "",
    "heures": "",
    "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86059644.html",
+   "url": "https://www.hellowork.com/fr-fr/emplois/76338540.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
@@ -948,16 +948,16 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-76338540",
+   "id": "hellowork-86059644",
    "source": "HelloWork",
-   "titre": "Regisseur Audiovisuel H/F TalentDigger",
+   "titre": "Régisseur Audiovisuel H/F Actual Talent",
    "employeur": "",
    "lieu": "",
    "contrat": "",
    "salaire": "",
    "heures": "",
    "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/76338540.html",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86059644.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
@@ -992,7 +992,7 @@
   {
    "id": "profilculture-502457",
    "source": "ProfilCulture",
-   "titre": "Chargé.e de production en éclairage dans le secteur de la Muséographie Urgent Big Bang Bondoufle (91) Spectacle vivant Événementiel CDI Dès que possible Urgent 27/11/26",
+   "titre": "Chargé.e de production en éclairage dans le secteur de la Muséographie Urgent Big Bang Bondoufle (91) Spectacle vivant Événementiel CDI Dès que possible Urgent 11/12/26",
    "employeur": "",
    "lieu": "",
    "contrat": "",
@@ -1069,6 +1069,28 @@
    "motifs": [
     "exposition",
     "maintenance",
+    "technicien"
+   ],
+   "score": 6,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "hellowork-82420477",
+   "source": "HelloWork",
+   "titre": "Technicien Audiovisuel Evenementiel H/F TalentDigger",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/82420477.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "événementiel",
     "technicien"
    ],
    "score": 6,
@@ -1180,28 +1202,6 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-82420477",
-   "source": "HelloWork",
-   "titre": "Technicien Audiovisuel Evenementiel H/F TalentDigger",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/82420477.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel",
-    "événementiel",
-    "technicien"
-   ],
-   "score": 6,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
    "id": "profilculture-503194",
    "source": "ProfilCulture",
    "titre": "Coordinateur·ice général·e Urgent Festival de cinéma de Douarnenez - Gouel ar Filmoù Douarnenez Douarnenez (29) Événementiel Audiovisuel CDI Au plus vite Urgent 08/12/26",
@@ -1240,27 +1240,6 @@
     "audiovisuel",
     "vidéo",
     "technicien"
-   ],
-   "score": 5,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
-   "id": "hellowork-80621751",
-   "source": "HelloWork",
-   "titre": "Responsable Audiovisuel Evenementiel H/F TalentDigger",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/80621751.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel",
-    "événementiel"
    ],
    "score": 5,
    "premiere_detection": "2026-12-08T15:50:11+00:00"
@@ -1324,6 +1303,27 @@
    "motifs": [
     "installateur",
     "enseigne"
+   ],
+   "score": 5,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "hellowork-80621751",
+   "source": "HelloWork",
+   "titre": "Responsable Audiovisuel Evenementiel H/F TalentDigger",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/80621751.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "événementiel"
    ],
    "score": 5,
    "premiere_detection": "2026-12-08T15:50:11+00:00"
@@ -1517,6 +1517,27 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
+   "id": "hellowork-79970116",
+   "source": "HelloWork",
+   "titre": "Technicien Audiovisuel H/F TalentDigger",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/79970116.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
    "id": "hellowork-86260619",
    "source": "HelloWork",
    "titre": "Regisseur Audio Senior H/F Actual group",
@@ -1567,27 +1588,6 @@
    "heures": "",
    "publiee": "",
    "url": "https://www.hellowork.com/fr-fr/emplois/80039303.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel",
-    "technicien"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
-   "id": "hellowork-79970116",
-   "source": "HelloWork",
-   "titre": "Technicien Audiovisuel H/F TalentDigger",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/79970116.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
@@ -2503,46 +2503,6 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "profilculture-501012",
-   "source": "ProfilCulture",
-   "titre": "Chargé·e de planning technique – location caméra & lumière Filme Montreuil (93) Audiovisuel CDI Dès que possible 10/11/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/charge-planning-technique-location-camera-amp-lumiere-501012.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel"
-   ],
-   "score": 3,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
-   "id": "profilculture-501389",
-   "source": "ProfilCulture",
-   "titre": "Préparateur·rice de commandes caméra Filme Montreuil (93) Audiovisuel CDI Dès que possible 10/11/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/preparateur-rice-commandes-camera-501389.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel"
-   ],
-   "score": 3,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
    "id": "hellowork-85372337",
    "source": "HelloWork",
    "titre": "Responsable Audiovisuel H/F TalentDigger",
@@ -2658,6 +2618,46 @@
    "salaire_annuel_est": null,
    "motifs": [
     "adhésif"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "profilculture-501012",
+   "source": "ProfilCulture",
+   "titre": "Chargé·e de planning technique – location caméra & lumière Filme Montreuil (93) Audiovisuel CDI Dès que possible 10/11/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/charge-planning-technique-location-camera-amp-lumiere-501012.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "profilculture-501389",
+   "source": "ProfilCulture",
+   "titre": "Préparateur·rice de commandes caméra Filme Montreuil (93) Audiovisuel CDI Dès que possible 10/11/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/preparateur-rice-commandes-camera-501389.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel"
    ],
    "score": 3,
    "premiere_detection": "2026-12-08T15:50:11+00:00"
