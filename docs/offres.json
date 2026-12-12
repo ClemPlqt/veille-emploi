@@ -1,10 +1,72 @@
 {
- "genere_le": "2026-12-11T11:47:14+00:00",
- "nb_offres": 129,
+ "genere_le": "2026-12-12T05:46:59+00:00",
+ "nb_offres": 132,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
  ],
  "offres": [
+  {
+   "id": "hellowork-86436707",
+   "source": "HelloWork",
+   "titre": "Directeur de Collection Luxe H/F Sintel",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86436707.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "collection",
+    "luxe"
+   ],
+   "score": 5,
+   "premiere_detection": "2026-12-12T05:46:59+00:00"
+  },
+  {
+   "id": "hellowork-85400839",
+   "source": "HelloWork",
+   "titre": "Poseur en Enseigne et Signalétique H/F Randstad",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85400839.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "signalétique",
+    "enseigne"
+   ],
+   "score": 5,
+   "premiere_detection": "2026-12-12T05:46:59+00:00"
+  },
+  {
+   "id": "hellowork-86428663",
+   "source": "HelloWork",
+   "titre": "Poseur d'Adhésif H/F Horizon Pixel",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86428663.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "adhésif"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-12T05:46:59+00:00"
+  },
   {
    "id": "profilculture-503360",
    "source": "ProfilCulture",
@@ -821,28 +883,6 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-85953092",
-   "source": "HelloWork",
-   "titre": "Responsable de Collection H/F Galeries Lafayette",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85953092.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "collection",
-    "galerie",
-    "galerie"
-   ],
-   "score": 8,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
    "id": "hellowork-86261604",
    "source": "HelloWork",
    "titre": "Régisseur·se des Bâtiments des Expositions et des Événements H/F CIPAC",
@@ -906,6 +946,28 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
+   "id": "hellowork-85953092",
+   "source": "HelloWork",
+   "titre": "Responsable de Collection H/F Galeries Lafayette",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85953092.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "collection",
+    "galerie",
+    "galerie"
+   ],
+   "score": 8,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
    "id": "profilculture-501993",
    "source": "ProfilCulture",
    "titre": "Monteur.se-encadreur.se des dessins d’architecture Centre Pompidou Paris 3e Patrimoine • Politique Culturelle CDI Dès que possible 18/11/26",
@@ -927,16 +989,16 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-76338540",
+   "id": "hellowork-86059644",
    "source": "HelloWork",
-   "titre": "Regisseur Audiovisuel H/F TalentDigger",
+   "titre": "Régisseur Audiovisuel H/F Actual Talent",
    "employeur": "",
    "lieu": "",
    "contrat": "",
    "salaire": "",
    "heures": "",
    "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/76338540.html",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86059644.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
@@ -948,16 +1010,16 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-86059644",
+   "id": "hellowork-76338540",
    "source": "HelloWork",
-   "titre": "Régisseur Audiovisuel H/F Actual Talent",
+   "titre": "Regisseur Audiovisuel H/F TalentDigger",
    "employeur": "",
    "lieu": "",
    "contrat": "",
    "salaire": "",
    "heures": "",
    "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86059644.html",
+   "url": "https://www.hellowork.com/fr-fr/emplois/76338540.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
@@ -1075,28 +1137,6 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-82420477",
-   "source": "HelloWork",
-   "titre": "Technicien Audiovisuel Evenementiel H/F TalentDigger",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/82420477.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel",
-    "événementiel",
-    "technicien"
-   ],
-   "score": 6,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
    "id": "hellowork-80909799",
    "source": "HelloWork",
    "titre": "Poseur Adhésif et Signalétique H/F Creation Europeenne Gravures et Empreint",
@@ -1202,6 +1242,28 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
+   "id": "hellowork-82420477",
+   "source": "HelloWork",
+   "titre": "Technicien Audiovisuel Evenementiel H/F TalentDigger",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/82420477.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "événementiel",
+    "technicien"
+   ],
+   "score": 6,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
    "id": "profilculture-503194",
    "source": "ProfilCulture",
    "titre": "Coordinateur·ice général·e Urgent Festival de cinéma de Douarnenez - Gouel ar Filmoù Douarnenez Douarnenez (29) Événementiel Audiovisuel CDI Au plus vite Urgent 08/12/26",
@@ -1240,6 +1302,27 @@
     "audiovisuel",
     "vidéo",
     "technicien"
+   ],
+   "score": 5,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "hellowork-80621751",
+   "source": "HelloWork",
+   "titre": "Responsable Audiovisuel Evenementiel H/F TalentDigger",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/80621751.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "événementiel"
    ],
    "score": 5,
    "premiere_detection": "2026-12-08T15:50:11+00:00"
@@ -1303,27 +1386,6 @@
    "motifs": [
     "installateur",
     "enseigne"
-   ],
-   "score": 5,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
-   "id": "hellowork-80621751",
-   "source": "HelloWork",
-   "titre": "Responsable Audiovisuel Evenementiel H/F TalentDigger",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/80621751.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel",
-    "événementiel"
    ],
    "score": 5,
    "premiere_detection": "2026-12-08T15:50:11+00:00"
