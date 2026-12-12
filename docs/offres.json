@@ -1,10 +1,92 @@
 {
- "genere_le": "2026-12-12T05:46:59+00:00",
- "nb_offres": 132,
+ "genere_le": "2026-12-12T21:59:33+00:00",
+ "nb_offres": 136,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
  ],
  "offres": [
+  {
+   "id": "hellowork-86455377",
+   "source": "HelloWork",
+   "titre": "Régisseur Polyvalent Son et Vidéo - Mairie d'Herblay-Sur-Seine H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86455377.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur",
+    "vidéo",
+    "polyvalent"
+   ],
+   "score": 7,
+   "premiere_detection": "2026-12-12T21:59:33+00:00"
+  },
+  {
+   "id": "hellowork-86455754",
+   "source": "HelloWork",
+   "titre": "Gestionnaire de Collections Botaniques - Lyon H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86455754.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "collection"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-12T21:59:33+00:00"
+  },
+  {
+   "id": "hellowork-86451294",
+   "source": "HelloWork",
+   "titre": "CDD - Visual Merchandiser - Paris H/F Louis Vuitton",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86451294.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "merchandiser"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-12T21:59:33+00:00"
+  },
+  {
+   "id": "hellowork-86455070",
+   "source": "HelloWork",
+   "titre": "Régisseur - Sèvres H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86455070.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-12T21:59:33+00:00"
+  },
   {
    "id": "hellowork-86436707",
    "source": "HelloWork",
@@ -565,46 +647,6 @@
    "premiere_detection": "2026-12-09T01:49:45+00:00"
   },
   {
-   "id": "hellowork-86222614",
-   "source": "HelloWork",
-   "titre": "Régisseur Loges et Entretien des Locaux - Accueil des Artistes Saison Culturelle H/F Communes",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86222614.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-09T01:49:45+00:00"
-  },
-  {
-   "id": "hellowork-85124628",
-   "source": "HelloWork",
-   "titre": "Régisseur Technique et Bâtiment Cdl - Montreuil H/F Communes",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85124628.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-09T01:49:45+00:00"
-  },
-  {
    "id": "hellowork-85092171",
    "source": "HelloWork",
    "titre": "Technicien Audiovisuel H/F SNEF",
@@ -726,6 +768,46 @@
    "motifs": [
     "audiovisuel",
     "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-86222614",
+   "source": "HelloWork",
+   "titre": "Régisseur Loges et Entretien des Locaux - Accueil des Artistes Saison Culturelle H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86222614.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-85124628",
+   "source": "HelloWork",
+   "titre": "Régisseur Technique et Bâtiment Cdl - Montreuil H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85124628.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
    ],
    "score": 4,
    "premiere_detection": "2026-12-09T01:49:45+00:00"
@@ -989,16 +1071,16 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-86059644",
+   "id": "hellowork-76338540",
    "source": "HelloWork",
-   "titre": "Régisseur Audiovisuel H/F Actual Talent",
+   "titre": "Regisseur Audiovisuel H/F TalentDigger",
    "employeur": "",
    "lieu": "",
    "contrat": "",
    "salaire": "",
    "heures": "",
    "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86059644.html",
+   "url": "https://www.hellowork.com/fr-fr/emplois/76338540.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
@@ -1010,16 +1092,16 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-76338540",
+   "id": "hellowork-86059644",
    "source": "HelloWork",
-   "titre": "Regisseur Audiovisuel H/F TalentDigger",
+   "titre": "Régisseur Audiovisuel H/F Actual Talent",
    "employeur": "",
    "lieu": "",
    "contrat": "",
    "salaire": "",
    "heures": "",
    "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/76338540.html",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86059644.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
@@ -1600,26 +1682,6 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-86260619",
-   "source": "HelloWork",
-   "titre": "Regisseur Audio Senior H/F Actual group",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86260619.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
    "id": "hellowork-86266329",
    "source": "HelloWork",
    "titre": "Regisseur Audio Senior H/F Cette entreprise souhaite rester anonyme",
@@ -1630,6 +1692,26 @@
    "heures": "",
    "publiee": "",
    "url": "https://www.hellowork.com/fr-fr/emplois/86266329.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "hellowork-86260619",
+   "source": "HelloWork",
+   "titre": "Regisseur Audio Senior H/F Actual group",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86260619.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
@@ -2463,46 +2545,6 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "profilculture-502703",
-   "source": "ProfilCulture",
-   "titre": "Rédacteur.rice reporteur.rice France Télévisions Papeete - Tahiti Audiovisuel CDI 30/11/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/redacteur-rice-reporteur-rice-502703.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel"
-   ],
-   "score": 3,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
-   "id": "profilculture-502702",
-   "source": "ProfilCulture",
-   "titre": "Scripte France Télévisions Papeete - Tahiti Audiovisuel CDI 30/11/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/scripte-502702.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel"
-   ],
-   "score": 3,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
    "id": "profilculture-502525",
    "source": "ProfilCulture",
    "titre": "Chargé.e de projet Logistique LAB Services Le Mans (72) Événementiel CDI 26/11/26",
@@ -2660,6 +2702,46 @@
    "salaire_annuel_est": null,
    "motifs": [
     "adhésif"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "profilculture-502703",
+   "source": "ProfilCulture",
+   "titre": "Rédacteur.rice reporteur.rice France Télévisions Papeete - Tahiti Audiovisuel CDI 30/11/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/redacteur-rice-reporteur-rice-502703.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "profilculture-502702",
+   "source": "ProfilCulture",
+   "titre": "Scripte France Télévisions Papeete - Tahiti Audiovisuel CDI 30/11/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/scripte-502702.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel"
    ],
    "score": 3,
    "premiere_detection": "2026-12-08T15:50:11+00:00"
