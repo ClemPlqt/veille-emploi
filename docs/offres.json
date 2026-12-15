@@ -1,10 +1,214 @@
 {
- "genere_le": "2026-12-14T17:16:13+00:00",
- "nb_offres": 147,
+ "genere_le": "2026-12-15T13:29:27+00:00",
+ "nb_offres": 157,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
  ],
  "offres": [
+  {
+   "id": "hellowork-79990558",
+   "source": "HelloWork",
+   "titre": "Régisseur Polyvalent de Spectacle H/F Mairie de Sartrouville",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/79990558.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur",
+    "polyvalent"
+   ],
+   "score": 6,
+   "premiere_detection": "2026-12-15T13:29:27+00:00"
+  },
+  {
+   "id": "hellowork-86513501",
+   "source": "HelloWork",
+   "titre": "Poseur d'Enseignes et d'Adhesifs H/F BIRD Lyon",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86513501.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "adhésif",
+    "enseigne"
+   ],
+   "score": 5,
+   "premiere_detection": "2026-12-15T13:29:27+00:00"
+  },
+  {
+   "id": "hellowork-86500654",
+   "source": "HelloWork",
+   "titre": "Applicateur Covering - Poseur Enseignes H/F Numerica Invest",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86500654.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "covering",
+    "enseigne"
+   ],
+   "score": 5,
+   "premiere_detection": "2026-12-15T13:29:27+00:00"
+  },
+  {
+   "id": "profilculture-503567",
+   "source": "ProfilCulture",
+   "titre": "Gestionnaire de droits aux pôles édition & exposition - Service autorisation France Adagp Paris 6e Art • Architecture • Design CDI Janvier 2027 15/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/gestionnaire-droits-aux-poles-edition-amp-exposition-service-autorisation-france-503567.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "exposition"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-15T13:29:27+00:00"
+  },
+  {
+   "id": "hellowork-86494749",
+   "source": "HelloWork",
+   "titre": "Responsable de Collection - Petite Maroquinerie Lunettes et Exotiques H/F Berluti",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86494749.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "collection"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-15T13:29:27+00:00"
+  },
+  {
+   "id": "hellowork-86493076",
+   "source": "HelloWork",
+   "titre": "Gestionnaire de Collection Archéologique H/F CNRS",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86493076.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "collection"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-15T13:29:27+00:00"
+  },
+  {
+   "id": "hellowork-85504493",
+   "source": "HelloWork",
+   "titre": "Regisseur Technique - Mairie de Gonesse H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85504493.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-15T13:29:27+00:00"
+  },
+  {
+   "id": "hellowork-86523732",
+   "source": "HelloWork",
+   "titre": "Régisseur Technique H/F Service Public",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86523732.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-15T13:29:27+00:00"
+  },
+  {
+   "id": "hellowork-86486777",
+   "source": "HelloWork",
+   "titre": "Poseur d'Adhesif H/F Re'flex Services",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86486777.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "adhésif"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-15T13:29:27+00:00"
+  },
+  {
+   "id": "hellowork-86446948",
+   "source": "HelloWork",
+   "titre": "Technicien Poseur d'Enseignes H/F Isocell Recrutement",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86446948.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "enseigne",
+    "technicien"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-15T13:29:27+00:00"
+  },
   {
    "id": "hellowork-86469321",
    "source": "HelloWork",
@@ -51,6 +255,27 @@
    "premiere_detection": "2026-12-14T17:16:13+00:00"
   },
   {
+   "id": "hellowork-86482427",
+   "source": "HelloWork",
+   "titre": "Poseur d'Enseignes Lumineuses et d'Adhesifs H/F Lucendi",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86482427.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "adhésif",
+    "enseigne"
+   ],
+   "score": 5,
+   "premiere_detection": "2026-12-14T17:16:13+00:00"
+  },
+  {
    "id": "hellowork-86474888",
    "source": "HelloWork",
    "titre": "Poseur - Poseuse d'Enseignes et de Signalétique H/F SIGN",
@@ -66,27 +291,6 @@
    "salaire_annuel_est": null,
    "motifs": [
     "signalétique",
-    "enseigne"
-   ],
-   "score": 5,
-   "premiere_detection": "2026-12-14T17:16:13+00:00"
-  },
-  {
-   "id": "hellowork-86482427",
-   "source": "HelloWork",
-   "titre": "Poseur d'Enseignes Lumineuses et d'Adhesifs Debutant H/F Lucendi",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86482427.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "adhésif",
     "enseigne"
    ],
    "score": 5,
@@ -133,26 +337,6 @@
    "premiere_detection": "2026-12-14T17:16:13+00:00"
   },
   {
-   "id": "hellowork-86480178",
-   "source": "HelloWork",
-   "titre": "Poseur d'Adhésif H/F Semios",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86480178.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "adhésif"
-   ],
-   "score": 3,
-   "premiere_detection": "2026-12-14T17:16:13+00:00"
-  },
-  {
    "id": "hellowork-86480365",
    "source": "HelloWork",
    "titre": "Poseur d'Adhésif H/F Semios",
@@ -163,6 +347,26 @@
    "heures": "",
    "publiee": "",
    "url": "https://www.hellowork.com/fr-fr/emplois/86480365.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "adhésif"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-14T17:16:13+00:00"
+  },
+  {
+   "id": "hellowork-86480178",
+   "source": "HelloWork",
+   "titre": "Poseur d'Adhésif H/F Semios",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86480178.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
@@ -194,26 +398,6 @@
    "premiere_detection": "2026-12-13T09:38:14+00:00"
   },
   {
-   "id": "hellowork-84359608",
-   "source": "HelloWork",
-   "titre": "Régisseur d'Immeubles H/F HLM",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84359608.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-13T09:38:14+00:00"
-  },
-  {
    "id": "hellowork-83282117",
    "source": "HelloWork",
    "titre": "Régisseur - Equipier de Salle de Réunion H/F CHATEAUFORM",
@@ -224,6 +408,26 @@
    "heures": "",
    "publiee": "",
    "url": "https://www.hellowork.com/fr-fr/emplois/83282117.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-13T09:38:14+00:00"
+  },
+  {
+   "id": "hellowork-84359608",
+   "source": "HelloWork",
+   "titre": "Régisseur d'Immeubles H/F HLM",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84359608.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
@@ -815,26 +1019,6 @@
    "premiere_detection": "2026-12-09T01:49:45+00:00"
   },
   {
-   "id": "hellowork-79754424",
-   "source": "HelloWork",
-   "titre": "Régisseur Technique & Opérationnel H/F Eiffage Énergie Systèmes",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/79754424.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-09T01:49:45+00:00"
-  },
-  {
    "id": "hellowork-85092171",
    "source": "HelloWork",
    "titre": "Technicien Audiovisuel H/F SNEF",
@@ -956,6 +1140,26 @@
    "motifs": [
     "audiovisuel",
     "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-09T01:49:45+00:00"
+  },
+  {
+   "id": "hellowork-79754424",
+   "source": "HelloWork",
+   "titre": "Régisseur Technique & Opérationnel H/F Eiffage Énergie Systèmes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/79754424.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
    ],
    "score": 4,
    "premiere_detection": "2026-12-09T01:49:45+00:00"
@@ -2091,46 +2295,6 @@
    "premiere_detection": "2026-12-08T15:50:11+00:00"
   },
   {
-   "id": "hellowork-84153289",
-   "source": "HelloWork",
-   "titre": "Responsable Collectionstissus & Accessoires - Paris - Art de Vivre H/F Job2beDone",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84153289.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "collection"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
-   "id": "hellowork-86212130",
-   "source": "HelloWork",
-   "titre": "Agent de Médiathèque - Responsable des Collections Image son & Cultures Numériques H/F Etablissements publics de coopération intercommunale",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86212130.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "collection"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-08T15:50:11+00:00"
-  },
-  {
    "id": "hellowork-83161688",
    "source": "HelloWork",
    "titre": "CDD - Visual Merchandiser - Avenue Montaigne H/F Chanel",
@@ -2466,6 +2630,46 @@
    "salaire_annuel_est": null,
    "motifs": [
     "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "hellowork-84153289",
+   "source": "HelloWork",
+   "titre": "Responsable Collectionstissus & Accessoires - Paris - Art de Vivre H/F Job2beDone",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84153289.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "collection"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-08T15:50:11+00:00"
+  },
+  {
+   "id": "hellowork-86212130",
+   "source": "HelloWork",
+   "titre": "Agent de Médiathèque - Responsable des Collections Image son & Cultures Numériques H/F Etablissements publics de coopération intercommunale",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86212130.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "collection"
    ],
    "score": 4,
    "premiere_detection": "2026-12-08T15:50:11+00:00"
