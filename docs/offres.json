@@ -1,10 +1,52 @@
 {
- "genere_le": "2026-12-16T06:47:32+00:00",
- "nb_offres": 50,
+ "genere_le": "2026-12-16T17:54:53+00:00",
+ "nb_offres": 46,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
  ],
  "offres": [
+  {
+   "id": "profilculture-503666",
+   "source": "ProfilCulture",
+   "titre": "Technicien.ne de maintenance SAV DUSHOW Carros (06) Événementiel CDI 16/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/technicien-maintenance-sav-503666.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "maintenance",
+    "événementiel",
+    "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-16T17:54:53+00:00"
+  },
+  {
+   "id": "hellowork-86557720",
+   "source": "HelloWork",
+   "titre": "Collection Coordinator - Artisanal & Special Projects Paris Fr H/F OTB",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86557720.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "collection"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-16T17:54:53+00:00"
+  },
   {
    "id": "hellowork-86539036",
    "source": "HelloWork",
@@ -850,27 +892,6 @@
    "premiere_detection": "2026-12-10T05:41:15+00:00"
   },
   {
-   "id": "hellowork-85213132",
-   "source": "HelloWork",
-   "titre": "Enseigniste Polyvalent - Fabricant-Poseur d'Enseignes H/F YELED",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85213132.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "enseigne",
-    "polyvalent"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-10T05:41:15+00:00"
-  },
-  {
    "id": "hellowork-86349439",
    "source": "HelloWork",
    "titre": "Régisseur de Bâtiments Centraux - Département de Seine-Saint-Denis H/F Conseils départementaux",
@@ -912,125 +933,25 @@
    "premiere_detection": "2026-12-10T05:41:15+00:00"
   },
   {
-   "id": "hellowork-86320218",
+   "id": "hellowork-85213132",
    "source": "HelloWork",
-   "titre": "Visual Merchandiser Paris J Fr H/F Dolce Gabbana",
+   "titre": "Enseigniste Polyvalent - Fabricant-Poseur d'Enseignes H/F YELED",
    "employeur": "",
    "lieu": "",
    "contrat": "",
    "salaire": "",
    "heures": "",
    "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86320218.html",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85213132.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
    "motifs": [
-    "merchandiser"
+    "enseigne",
+    "polyvalent"
    ],
    "score": 4,
-   "premiere_detection": "2026-12-09T14:43:32+00:00"
-  },
-  {
-   "id": "hellowork-86314560",
-   "source": "HelloWork",
-   "titre": "Régisseur Principal Plateau H/F Théâtre des Quartiers d'Ivry",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86314560.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-09T14:43:32+00:00"
-  },
-  {
-   "id": "hellowork-86322977",
-   "source": "HelloWork",
-   "titre": "Régisseur Technique du Pôle Culturel - Grand Paris Sud est Avenir T11 H/F Etablissements publics de coopération intercommunale",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86322977.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-09T14:43:32+00:00"
-  },
-  {
-   "id": "hellowork-86319756",
-   "source": "HelloWork",
-   "titre": "Technicien Audiovisuel H/F Audio Visual Services Corporation Sarl",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86319756.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel",
-    "technicien"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-09T14:43:32+00:00"
-  },
-  {
-   "id": "hellowork-85929322",
-   "source": "HelloWork",
-   "titre": "CDI - Head Of Collection Development & Industrialization H/F Chanel",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85929322.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "collection"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-09T14:43:32+00:00"
-  },
-  {
-   "id": "hellowork-86318705",
-   "source": "HelloWork",
-   "titre": "Poseur - Poseuse d'Adhésifs H/F Dubois Menuiserie",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86318705.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "adhésif"
-   ],
-   "score": 3,
-   "premiere_detection": "2026-12-09T14:43:32+00:00"
+   "premiere_detection": "2026-12-10T05:41:15+00:00"
   }
  ]
 }
