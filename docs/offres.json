@@ -1,10 +1,70 @@
 {
- "genere_le": "2026-12-16T17:54:53+00:00",
- "nb_offres": 46,
+ "genere_le": "2026-12-16T23:58:29+00:00",
+ "nb_offres": 49,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
  ],
  "offres": [
+  {
+   "id": "hellowork-86574388",
+   "source": "HelloWork",
+   "titre": "Régisseur Technique H/F Ville de Limeil-Brévannes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86574388.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-16T23:58:29+00:00"
+  },
+  {
+   "id": "hellowork-86575085",
+   "source": "HelloWork",
+   "titre": "Régisseur au Sein de la Direction des Grands Evenements et Partenariats H/F",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86575085.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-16T23:58:29+00:00"
+  },
+  {
+   "id": "hellowork-86575436",
+   "source": "HelloWork",
+   "titre": "Régisseur·se Technique en Conservatoire Spécialisé Lumière - Crd Val d'Yerres H/F Etablissements publics de coopération intercommunale",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86575436.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-16T23:58:29+00:00"
+  },
   {
    "id": "profilculture-503666",
    "source": "ProfilCulture",
@@ -871,27 +931,6 @@
    "premiere_detection": "2026-12-10T05:41:15+00:00"
   },
   {
-   "id": "hellowork-86335995",
-   "source": "HelloWork",
-   "titre": "Technicien Lead Audiovisuel H/F TalentDigger",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86335995.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel",
-    "technicien"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-10T05:41:15+00:00"
-  },
-  {
    "id": "hellowork-86349439",
    "source": "HelloWork",
    "titre": "Régisseur de Bâtiments Centraux - Département de Seine-Saint-Denis H/F Conseils départementaux",
@@ -922,6 +961,27 @@
    "heures": "",
    "publiee": "",
    "url": "https://www.hellowork.com/fr-fr/emplois/79916675.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel",
+    "technicien"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-10T05:41:15+00:00"
+  },
+  {
+   "id": "hellowork-86335995",
+   "source": "HelloWork",
+   "titre": "Technicien Lead Audiovisuel H/F TalentDigger",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86335995.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
