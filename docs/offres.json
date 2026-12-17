@@ -1,10 +1,98 @@
 {
- "genere_le": "2026-12-17T12:53:18+00:00",
- "nb_offres": 48,
+ "genere_le": "2026-12-17T18:22:28+00:00",
+ "nb_offres": 52,
  "erreurs": [
-  "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
+  "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}",
+  "HelloWork : https://www.hellowork.com/fr-fr/emploi/domaine_audiovisuel-ville_paris-75000.html HTTP 403",
+  "HelloWork : https://www.hellowork.com/fr-fr/emploi/metier_regisseur-des-expositions.html HTTP 403",
+  "HelloWork : https://www.hellowork.com/fr-fr/emploi/metier_visuel-merchandiser-ville_paris-75000.html HTTP 403",
+  "HelloWork : https://www.hellowork.com/fr-fr/emploi/metier_enseigniste.html HTTP 403",
+  "HelloWork : https://www.hellowork.com/fr-fr/emploi/mot-cle_regisseur-ville_paris-75000.html HTTP 403",
+  "HelloWork : https://www.hellowork.com/fr-fr/emploi/metier_regisseur-region_ile-de-france.html HTTP 403",
+  "HelloWork : https://www.hellowork.com/fr-fr/emploi/metier_technicien-audiovisuel-region_ile-de-france.html HTTP 403"
  ],
  "offres": [
+  {
+   "id": "profilculture-503767",
+   "source": "ProfilCulture",
+   "titre": "Régisseur.se ex situ / collection Institut d'art contemporain - Frac Rhône Alpes Villeurbanne (69) Art • Architecture • Design CDI Mars 2027 17/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/regisseur-situ-collection-503767.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur",
+    "collection"
+   ],
+   "score": 8,
+   "premiere_detection": "2026-12-17T18:22:28+00:00"
+  },
+  {
+   "id": "profilculture-503800",
+   "source": "ProfilCulture",
+   "titre": "Secrétaire/assistant.e médicale en Service de Prévention et de Santé au Travail Autonome (SPSTA) France Télévisions Paris 15e Audiovisuel CDI 17/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/secretaire-assistant-medicale-service-prevention-sante-travail-autonome-spsta-503800.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-17T18:22:28+00:00"
+  },
+  {
+   "id": "profilculture-503790",
+   "source": "ProfilCulture",
+   "titre": "Coordinateur.rice de production The Gang Films Paris 8e Audiovisuel CDI Dès que possible 17/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/coordinateur-rice-production-503790.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-17T18:22:28+00:00"
+  },
+  {
+   "id": "profilculture-503779",
+   "source": "ProfilCulture",
+   "titre": "Assistant.e des productions EASY TIGER Paris 19e Audiovisuel CDI Février 2027 idéalement 17/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/assistant-des-productions-503779.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-17T18:22:28+00:00"
+  },
   {
    "id": "hellowork-86584302",
    "source": "HelloWork",
