@@ -1,10 +1,94 @@
 {
- "genere_le": "2026-12-17T05:42:17+00:00",
- "nb_offres": 44,
+ "genere_le": "2026-12-17T12:53:18+00:00",
+ "nb_offres": 48,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
  ],
  "offres": [
+  {
+   "id": "hellowork-86584302",
+   "source": "HelloWork",
+   "titre": "Technicien Audiovisuel - Régisseur Adjoint H/F DEPARTEMENT DU VAL D'OISE",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86584302.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur",
+    "audiovisuel",
+    "technicien"
+   ],
+   "score": 8,
+   "premiere_detection": "2026-12-17T12:53:18+00:00"
+  },
+  {
+   "id": "profilculture-503751",
+   "source": "ProfilCulture",
+   "titre": "Régisseur.se général.e Ateliers Médicis Clichy-sous-bois (93) Spectacle vivant Audiovisuel CDI Janvier ou Février 2027 17/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/regisseur-general-503751.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur",
+    "audiovisuel"
+   ],
+   "score": 7,
+   "premiere_detection": "2026-12-17T12:53:18+00:00"
+  },
+  {
+   "id": "hellowork-86586802",
+   "source": "HelloWork",
+   "titre": "Poseur d'Adhésifs Covering H/F Initial RH",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86586802.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "adhésif",
+    "covering"
+   ],
+   "score": 6,
+   "premiere_detection": "2026-12-17T12:53:18+00:00"
+  },
+  {
+   "id": "profilculture-503758",
+   "source": "ProfilCulture",
+   "titre": "PTA - Contrôleur.se de gestion France Télévisions Paris 15e Audiovisuel CDI 17/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/pta-controleur-gestion-503758.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-17T12:53:18+00:00"
+  },
   {
    "id": "hellowork-83400694",
    "source": "HelloWork",
@@ -395,26 +479,6 @@
    "premiere_detection": "2026-12-15T13:29:27+00:00"
   },
   {
-   "id": "hellowork-86486777",
-   "source": "HelloWork",
-   "titre": "Poseur d'Adhesif H/F Re'flex Services",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86486777.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "adhésif"
-   ],
-   "score": 3,
-   "premiere_detection": "2026-12-15T13:29:27+00:00"
-  },
-  {
    "id": "hellowork-86446948",
    "source": "HelloWork",
    "titre": "Technicien Poseur d'Enseignes H/F Isocell Recrutement",
@@ -431,6 +495,26 @@
    "motifs": [
     "enseigne",
     "technicien"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-15T13:29:27+00:00"
+  },
+  {
+   "id": "hellowork-86486777",
+   "source": "HelloWork",
+   "titre": "Poseur d'Adhesif H/F Re'flex Services",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86486777.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "adhésif"
    ],
    "score": 3,
    "premiere_detection": "2026-12-15T13:29:27+00:00"
