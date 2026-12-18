@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-17T18:22:28+00:00",
- "nb_offres": 52,
+ "genere_le": "2026-12-18T01:44:00+00:00",
+ "nb_offres": 47,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}",
   "HelloWork : https://www.hellowork.com/fr-fr/emploi/domaine_audiovisuel-ville_paris-75000.html HTTP 403",
@@ -978,108 +978,6 @@
    ],
    "score": 3,
    "premiere_detection": "2026-12-12T05:46:59+00:00"
-  },
-  {
-   "id": "profilculture-503360",
-   "source": "ProfilCulture",
-   "titre": "Chargé.e des ressources humaines & de la paie AIM Motion Spectaculaires Rennes (35) Événementiel Audiovisuel CDI Janvier 2027 10/12/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/charge-des-ressources-humaines-amp-paie-503360.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel",
-    "événementiel"
-   ],
-   "score": 5,
-   "premiere_detection": "2026-12-10T22:29:17+00:00"
-  },
-  {
-   "id": "profilculture-498767",
-   "source": "ProfilCulture",
-   "titre": "Responsable communication évènementielle & partenariats médias INA Bry-sur-Marne (94) Audiovisuel CDI Dès que possible 10/12/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/responsable-communication-evenementielle-amp-partenariats-medias-498767.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel",
-    "événementiel"
-   ],
-   "score": 5,
-   "premiere_detection": "2026-12-10T22:29:17+00:00"
-  },
-  {
-   "id": "hellowork-86377568",
-   "source": "HelloWork",
-   "titre": "Gestionnaire de Collections Botaniques H/F Ville de Lyon",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86377568.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "collection"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-10T22:29:17+00:00"
-  },
-  {
-   "id": "hellowork-86388911",
-   "source": "HelloWork",
-   "titre": "Régisseur - Régisseuse Adjoint·e Russophone H/F",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86388911.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-10T22:29:17+00:00"
-  },
-  {
-   "id": "profilculture-503374",
-   "source": "ProfilCulture",
-   "titre": "Administrateur·rice L'Armada Productions Saint-Erblon (35) Spectacle vivant Audiovisuel CDI 1er février 2027 10/12/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/administrateur-rice-503374.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel"
-   ],
-   "score": 3,
-   "premiere_detection": "2026-12-10T22:29:17+00:00"
   }
  ]
 }
