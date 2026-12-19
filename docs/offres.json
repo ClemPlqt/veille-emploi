@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-18T01:44:00+00:00",
- "nb_offres": 47,
+ "genere_le": "2026-12-19T10:41:49+00:00",
+ "nb_offres": 44,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}",
   "HelloWork : https://www.hellowork.com/fr-fr/emploi/domaine_audiovisuel-ville_paris-75000.html HTTP 403",
@@ -916,68 +916,6 @@
    ],
    "score": 4,
    "premiere_detection": "2026-12-12T21:59:33+00:00"
-  },
-  {
-   "id": "hellowork-85400839",
-   "source": "HelloWork",
-   "titre": "Poseur en Enseigne et Signalétique H/F Randstad",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85400839.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "signalétique",
-    "enseigne"
-   ],
-   "score": 5,
-   "premiere_detection": "2026-12-12T05:46:59+00:00"
-  },
-  {
-   "id": "hellowork-86436707",
-   "source": "HelloWork",
-   "titre": "Directeur de Collection Luxe H/F Sintel",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86436707.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "collection",
-    "luxe"
-   ],
-   "score": 5,
-   "premiere_detection": "2026-12-12T05:46:59+00:00"
-  },
-  {
-   "id": "hellowork-86428663",
-   "source": "HelloWork",
-   "titre": "Poseur d'Adhésif H/F Horizon Pixel",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86428663.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "adhésif"
-   ],
-   "score": 3,
-   "premiere_detection": "2026-12-12T05:46:59+00:00"
   }
  ]
 }
