@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-19T10:41:49+00:00",
- "nb_offres": 44,
+ "genere_le": "2026-12-19T22:58:19+00:00",
+ "nb_offres": 40,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}",
   "HelloWork : https://www.hellowork.com/fr-fr/emploi/domaine_audiovisuel-ville_paris-75000.html HTTP 403",
@@ -834,88 +834,6 @@
    ],
    "score": 4,
    "premiere_detection": "2026-12-13T09:38:14+00:00"
-  },
-  {
-   "id": "hellowork-86455377",
-   "source": "HelloWork",
-   "titre": "Régisseur Polyvalent Son et Vidéo - Mairie d'Herblay-Sur-Seine H/F Communes",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86455377.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur",
-    "vidéo",
-    "polyvalent"
-   ],
-   "score": 7,
-   "premiere_detection": "2026-12-12T21:59:33+00:00"
-  },
-  {
-   "id": "hellowork-86455754",
-   "source": "HelloWork",
-   "titre": "Gestionnaire de Collections Botaniques - Lyon H/F Communes",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86455754.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "collection"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-12T21:59:33+00:00"
-  },
-  {
-   "id": "hellowork-86451294",
-   "source": "HelloWork",
-   "titre": "CDD - Visual Merchandiser - Paris H/F Louis Vuitton",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86451294.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "merchandiser"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-12T21:59:33+00:00"
-  },
-  {
-   "id": "hellowork-86455070",
-   "source": "HelloWork",
-   "titre": "Régisseur - Sèvres H/F Communes",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86455070.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-12T21:59:33+00:00"
   }
  ]
 }
