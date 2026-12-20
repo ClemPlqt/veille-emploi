@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-19T22:58:19+00:00",
- "nb_offres": 40,
+ "genere_le": "2026-12-20T14:25:30+00:00",
+ "nb_offres": 37,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}",
   "HelloWork : https://www.hellowork.com/fr-fr/emploi/domaine_audiovisuel-ville_paris-75000.html HTTP 403",
@@ -773,67 +773,6 @@
    ],
    "score": 3,
    "premiere_detection": "2026-12-14T17:16:13+00:00"
-  },
-  {
-   "id": "hellowork-83289807",
-   "source": "HelloWork",
-   "titre": "Technicien Poseur Adhesif H/F PRO INTER",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/83289807.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "adhésif",
-    "technicien"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-13T09:38:14+00:00"
-  },
-  {
-   "id": "hellowork-83282117",
-   "source": "HelloWork",
-   "titre": "Régisseur - Equipier de Salle de Réunion H/F CHATEAUFORM",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/83282117.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-13T09:38:14+00:00"
-  },
-  {
-   "id": "hellowork-84359608",
-   "source": "HelloWork",
-   "titre": "Régisseur d'Immeubles H/F HLM",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84359608.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-13T09:38:14+00:00"
   }
  ]
 }
