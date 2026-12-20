@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-20T14:25:30+00:00",
- "nb_offres": 37,
+ "genere_le": "2026-12-20T22:18:44+00:00",
+ "nb_offres": 42,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}",
   "HelloWork : https://www.hellowork.com/fr-fr/emploi/domaine_audiovisuel-ville_paris-75000.html HTTP 403",
@@ -8,10 +8,110 @@
   "HelloWork : https://www.hellowork.com/fr-fr/emploi/metier_visuel-merchandiser-ville_paris-75000.html HTTP 403",
   "HelloWork : https://www.hellowork.com/fr-fr/emploi/metier_enseigniste.html HTTP 403",
   "HelloWork : https://www.hellowork.com/fr-fr/emploi/mot-cle_regisseur-ville_paris-75000.html HTTP 403",
-  "HelloWork : https://www.hellowork.com/fr-fr/emploi/metier_regisseur-region_ile-de-france.html HTTP 403",
   "HelloWork : https://www.hellowork.com/fr-fr/emploi/metier_technicien-audiovisuel-region_ile-de-france.html HTTP 403"
  ],
  "offres": [
+  {
+   "id": "hellowork-86666090",
+   "source": "HelloWork",
+   "titre": "Régisseur Polyvalent de Spectacle - Mairie de Sartrouville H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86666090.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur",
+    "polyvalent"
+   ],
+   "score": 6,
+   "premiere_detection": "2026-12-20T22:18:44+00:00"
+  },
+  {
+   "id": "hellowork-86665269",
+   "source": "HelloWork",
+   "titre": "Régisseur Technique - Limeil-Brévannes H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86665269.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-20T22:18:44+00:00"
+  },
+  {
+   "id": "hellowork-86664896",
+   "source": "HelloWork",
+   "titre": "Régisseur au Sein de la Direction des Grands Evenements et Partenariats - Saint-Denis H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86664896.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-20T22:18:44+00:00"
+  },
+  {
+   "id": "hellowork-85616751",
+   "source": "HelloWork",
+   "titre": "Régisseur - Mairie d'Orsay H/F Communes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85616751.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-20T22:18:44+00:00"
+  },
+  {
+   "id": "hellowork-86599591",
+   "source": "HelloWork",
+   "titre": "Régisseur Référent H/F HLM",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86599591.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-20T22:18:44+00:00"
+  },
   {
    "id": "profilculture-503767",
    "source": "ProfilCulture",
@@ -199,26 +299,6 @@
    "premiere_detection": "2026-12-17T05:42:17+00:00"
   },
   {
-   "id": "hellowork-86574388",
-   "source": "HelloWork",
-   "titre": "Régisseur Technique H/F Ville de Limeil-Brévannes",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86574388.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-16T23:58:29+00:00"
-  },
-  {
    "id": "hellowork-86575085",
    "source": "HelloWork",
    "titre": "Régisseur au Sein de la Direction des Grands Evenements et Partenariats H/F",
@@ -249,6 +329,26 @@
    "heures": "",
    "publiee": "",
    "url": "https://www.hellowork.com/fr-fr/emplois/86575436.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-16T23:58:29+00:00"
+  },
+  {
+   "id": "hellowork-86574388",
+   "source": "HelloWork",
+   "titre": "Régisseur Technique H/F Ville de Limeil-Brévannes",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86574388.html",
    "texte": "",
    "permis": "",
    "salaire_annuel_est": null,
@@ -487,46 +587,6 @@
    "premiere_detection": "2026-12-15T13:29:27+00:00"
   },
   {
-   "id": "hellowork-86494749",
-   "source": "HelloWork",
-   "titre": "Responsable de Collection - Petite Maroquinerie Lunettes et Exotiques H/F Berluti",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86494749.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "collection"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-15T13:29:27+00:00"
-  },
-  {
-   "id": "hellowork-86493076",
-   "source": "HelloWork",
-   "titre": "Gestionnaire de Collection Archéologique H/F CNRS",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86493076.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "collection"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-15T13:29:27+00:00"
-  },
-  {
    "id": "hellowork-86523732",
    "source": "HelloWork",
    "titre": "Régisseur Technique H/F Service Public",
@@ -562,6 +622,46 @@
    "salaire_annuel_est": null,
    "motifs": [
     "régisseur"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-15T13:29:27+00:00"
+  },
+  {
+   "id": "hellowork-86494749",
+   "source": "HelloWork",
+   "titre": "Responsable de Collection - Petite Maroquinerie Lunettes et Exotiques H/F Berluti",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86494749.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "collection"
+   ],
+   "score": 4,
+   "premiere_detection": "2026-12-15T13:29:27+00:00"
+  },
+  {
+   "id": "hellowork-86493076",
+   "source": "HelloWork",
+   "titre": "Gestionnaire de Collection Archéologique H/F CNRS",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86493076.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "collection"
    ],
    "score": 4,
    "premiere_detection": "2026-12-15T13:29:27+00:00"
