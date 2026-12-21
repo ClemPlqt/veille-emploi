@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-20T22:18:44+00:00",
+ "genere_le": "2026-12-21T01:32:35+00:00",
  "nb_offres": 42,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}",
@@ -8,6 +8,7 @@
   "HelloWork : https://www.hellowork.com/fr-fr/emploi/metier_visuel-merchandiser-ville_paris-75000.html HTTP 403",
   "HelloWork : https://www.hellowork.com/fr-fr/emploi/metier_enseigniste.html HTTP 403",
   "HelloWork : https://www.hellowork.com/fr-fr/emploi/mot-cle_regisseur-ville_paris-75000.html HTTP 403",
+  "HelloWork : https://www.hellowork.com/fr-fr/emploi/metier_regisseur-region_ile-de-france.html HTTP 403",
   "HelloWork : https://www.hellowork.com/fr-fr/emploi/metier_technicien-audiovisuel-region_ile-de-france.html HTTP 403"
  ],
  "offres": [
