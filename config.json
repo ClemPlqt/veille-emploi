@@ -1,6 +1,7 @@
 {
   "affichage_jours": 7,
   "france_travail": {
+    "actif": false,
     "jours": 3,
     "departements": [
       "75",
@@ -60,24 +61,13 @@
       "base": "https://www.profilculture.com",
       "motif_lien": "/annonce/[a-z0-9-]+-(\\d+)\\.html",
       "urls": [
-        "https://www.profilculture.com/annonce/index/liste/contrat/cdi-1/secteur/audiovisuel-multimedia-edition-presse-communication-patrimoine-politique-culturelle-art-design-architecture-1-2-3-5-6",
+        "https://www.profilculture.com/annonce/index/liste/contrat/cdi-1/secteur/audiovisuel-multimedia-edition-presse-communication-patrimoine-politique-culturelle-art-design-architecture-1-2-3-5-6/page/1",
         "https://www.profilculture.com/annonce/index/liste/contrat/cdi-1/secteur/audiovisuel-multimedia-edition-presse-communication-patrimoine-politique-culturelle-art-design-architecture-1-2-3-5-6/page/2",
         "https://www.profilculture.com/annonce/index/liste/contrat/cdi-1/secteur/audiovisuel-multimedia-edition-presse-communication-patrimoine-politique-culturelle-art-design-architecture-1-2-3-5-6/page/3",
-        "https://www.profilculture.com/annonce/index/liste/contrat/cdi-1/secteur/audiovisuel-multimedia-edition-presse-communication-patrimoine-politique-culturelle-art-design-architecture-1-2-3-5-6/page/4"
-      ]
-    },
-    {
-      "nom": "HelloWork",
-      "base": "https://www.hellowork.com",
-      "motif_lien": "/fr-fr/emplois/(\\d+)\\.html",
-      "urls": [
-        "https://www.hellowork.com/fr-fr/emploi/domaine_audiovisuel-ville_paris-75000.html",
-        "https://www.hellowork.com/fr-fr/emploi/metier_regisseur-des-expositions.html",
-        "https://www.hellowork.com/fr-fr/emploi/metier_visuel-merchandiser-ville_paris-75000.html",
-        "https://www.hellowork.com/fr-fr/emploi/metier_enseigniste.html",
-        "https://www.hellowork.com/fr-fr/emploi/mot-cle_regisseur-ville_paris-75000.html",
-        "https://www.hellowork.com/fr-fr/emploi/metier_regisseur-region_ile-de-france.html",
-        "https://www.hellowork.com/fr-fr/emploi/metier_technicien-audiovisuel-region_ile-de-france.html"
+        "https://www.profilculture.com/annonce/index/liste/contrat/cdi-1/secteur/audiovisuel-multimedia-edition-presse-communication-patrimoine-politique-culturelle-art-design-architecture-1-2-3-5-6/page/4",
+        "https://www.profilculture.com/annonce/index/liste/contrat/cdd-2/secteur/audiovisuel-multimedia-edition-presse-communication-patrimoine-politique-culturelle-art-design-architecture-1-2-3-5-6/page/1",
+        "https://www.profilculture.com/annonce/index/liste/contrat/cdd-2/secteur/audiovisuel-multimedia-edition-presse-communication-patrimoine-politique-culturelle-art-design-architecture-1-2-3-5-6/page/2",
+        "https://www.profilculture.com/annonce/index/liste/contrat/cdd-2/secteur/audiovisuel-multimedia-edition-presse-communication-patrimoine-politique-culturelle-art-design-architecture-1-2-3-5-6/page/3"
       ]
     }
   ],
@@ -152,7 +142,14 @@
       "transport d'oeuvres": 5,
       "magasinier": 1,
       "logistique": 1,
-      "technicien": 1
+      "technicien": 1,
+      "registrar": 6,
+      "collection manager": 3,
+      "art public": 6,
+      "commande artistique": 6,
+      "chargé de production": 3,
+      "arts visuels": 4,
+      "arts plastiques": 4
     },
     "texte": {
       "oeuvres d'art": 2,
