@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-22T20:49:18+00:00",
- "nb_offres": 41,
+ "genere_le": "2026-12-23T07:49:32+00:00",
+ "nb_offres": 36,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}",
   "ProfilCulture : aucune offre reconnue sur https://www.profilculture.com/annonce/index/liste/contrat/cdd-2/secteur/audiovisuel-multimedia-edition-presse-communication-patrimoine-politique-culturelle-art-design-architecture-1-2-3-5-6/page/3 (structure de page changée ?)"
@@ -750,109 +750,6 @@
    ],
    "score": 4,
    "premiere_detection": "2026-12-16T17:54:53+00:00"
-  },
-  {
-   "id": "hellowork-86539036",
-   "source": "HelloWork",
-   "titre": "Poseur - Poseuse d'Enseigne et d'Adhésifs H/F Dupligrafic",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86539036.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "adhésif",
-    "enseigne"
-   ],
-   "score": 5,
-   "premiere_detection": "2026-12-16T06:47:32+00:00"
-  },
-  {
-   "id": "profilculture-503652",
-   "source": "ProfilCulture",
-   "titre": "Régisseur·se technique Art : Concept Paris 3e Art • Architecture • Design CDI - Temps partiel ou Free Lance Dès que possible 15/12/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/regisseur-technique-503652.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-16T06:47:32+00:00"
-  },
-  {
-   "id": "hellowork-86529635",
-   "source": "HelloWork",
-   "titre": "Technicien Audiovisuel ou Technicienne Audiovisuelle H/F Sciences Po",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86529635.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel",
-    "technicien"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-16T06:47:32+00:00"
-  },
-  {
-   "id": "hellowork-86428809",
-   "source": "HelloWork",
-   "titre": "Chargé de Mission Renfort Chantier des Collections Design CDD H/F Centre National d'Art et de Culture Georges Pompidou",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86428809.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "collection"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-16T06:47:32+00:00"
-  },
-  {
-   "id": "profilculture-503613",
-   "source": "ProfilCulture",
-   "titre": "Chargé.e de mécénat entreprises et fondations Festival international d'art lyrique d'Aix-en-Provence Aix-en-Provence (13) Spectacle vivant Événementiel CDI 1er février 2027 15/12/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/charge-mecenat-entreprises-fondations-503613.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "événementiel",
-    "fondation"
-   ],
-   "score": 3,
-   "premiere_detection": "2026-12-16T06:47:32+00:00"
   }
  ]
 }
