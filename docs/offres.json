@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-23T15:45:02+00:00",
- "nb_offres": 37,
+ "genere_le": "2026-12-23T21:17:55+00:00",
+ "nb_offres": 35,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}",
   "ProfilCulture : aucune offre reconnue sur https://www.profilculture.com/annonce/index/liste/contrat/cdd-2/secteur/audiovisuel-multimedia-edition-presse-communication-patrimoine-politique-culturelle-art-design-architecture-1-2-3-5-6/page/3 (structure de page changée ?)"
@@ -257,27 +257,6 @@
    "premiere_detection": "2026-12-22T20:49:18+00:00"
   },
   {
-   "id": "profilculture-504047",
-   "source": "ProfilCulture",
-   "titre": "Chargé.e de projets événementiels Fondation Recherche Alzheimer Paris 13ème Événementiel CDD Du 1er mars 2027 au 22 octobre 2027 22/12/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/charge-projets-evenementiels-504047.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "événementiel",
-    "fondation"
-   ],
-   "score": 3,
-   "premiere_detection": "2026-12-22T20:49:18+00:00"
-  },
-  {
    "id": "profilculture-503639",
    "source": "ProfilCulture",
    "titre": "Chargé.e de programmation jeunesse et bande dessinée, communication, logistique, partenariat et mécénat Littératures Européennes Cognac Cognac (16) Événementiel Edition • Presse • Communication CDD 6 mois 1er mars 2027 15/12/26",
@@ -355,6 +334,27 @@
    "salaire_annuel_est": null,
    "motifs": [
     "audiovisuel"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-22T20:49:18+00:00"
+  },
+  {
+   "id": "profilculture-504047",
+   "source": "ProfilCulture",
+   "titre": "Chargé.e de projets événementiels Fondation Recherche Alzheimer Paris 13ème Événementiel CDD Du 1er mars 2027 au 22 octobre 2027 22/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/charge-projets-evenementiels-504047.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "événementiel",
+    "fondation"
    ],
    "score": 3,
    "premiere_detection": "2026-12-22T20:49:18+00:00"
@@ -729,48 +729,6 @@
    ],
    "score": 4,
    "premiere_detection": "2026-12-16T23:58:29+00:00"
-  },
-  {
-   "id": "profilculture-503666",
-   "source": "ProfilCulture",
-   "titre": "Technicien.ne de maintenance SAV DUSHOW Carros (06) Événementiel CDI 16/12/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/technicien-maintenance-sav-503666.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "maintenance",
-    "événementiel",
-    "technicien"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-16T17:54:53+00:00"
-  },
-  {
-   "id": "hellowork-86557720",
-   "source": "HelloWork",
-   "titre": "Collection Coordinator - Artisanal & Special Projects Paris Fr H/F OTB",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86557720.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "collection"
-   ],
-   "score": 4,
-   "premiere_detection": "2026-12-16T17:54:53+00:00"
   }
  ]
 }
