@@ -1,15 +1,55 @@
 {
- "genere_le": "2026-12-24T08:45:07+00:00",
- "nb_offres": 32,
+ "genere_le": "2026-12-24T16:25:22+00:00",
+ "nb_offres": 30,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}",
   "ProfilCulture : aucune offre reconnue sur https://www.profilculture.com/annonce/index/liste/contrat/cdd-2/secteur/audiovisuel-multimedia-edition-presse-communication-patrimoine-politique-culturelle-art-design-architecture-1-2-3-5-6/page/3 (structure de page changée ?)"
  ],
  "offres": [
   {
+   "id": "profilculture-504099",
+   "source": "ProfilCulture",
+   "titre": "Responsable marketing digital et acquisition Inside Music Paris 9e Audiovisuel Edition • Presse • Communication CDI 1er février 2027 24/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/responsable-marketing-digital-acquisition-504099.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-24T16:25:22+00:00"
+  },
+  {
+   "id": "profilculture-504098",
+   "source": "ProfilCulture",
+   "titre": "Responsable communication & réseaux sociaux Inside Music Paris 9e Audiovisuel Edition • Presse • Communication CDI 1er février 2027 24/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/responsable-communication-amp-reseaux-sociaux-504098.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-24T16:25:22+00:00"
+  },
+  {
    "id": "profilculture-504073",
    "source": "ProfilCulture",
-   "titre": "Chargé·e de projet diffusion Ardèche Images Lussas (07) Audiovisuel CDI Temps partiel Au plus vite 24/12/26",
+   "titre": "Chargé·e de projet diffusion Urgent Ardèche Images Lussas (07) Audiovisuel CDI Temps partiel Au plus vite Urgent 24/12/26",
    "employeur": "",
    "lieu": "",
    "contrat": "",
@@ -584,90 +624,6 @@
    ],
    "score": 3,
    "premiere_detection": "2026-12-17T18:22:28+00:00"
-  },
-  {
-   "id": "hellowork-86584302",
-   "source": "HelloWork",
-   "titre": "Technicien Audiovisuel - Régisseur Adjoint H/F DEPARTEMENT DU VAL D'OISE",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86584302.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur",
-    "audiovisuel",
-    "technicien"
-   ],
-   "score": 8,
-   "premiere_detection": "2026-12-17T12:53:18+00:00"
-  },
-  {
-   "id": "profilculture-503751",
-   "source": "ProfilCulture",
-   "titre": "Régisseur.se général.e Ateliers Médicis Clichy-sous-bois (93) Spectacle vivant Audiovisuel CDI Janvier ou Février 2027 17/12/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/regisseur-general-503751.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur",
-    "audiovisuel"
-   ],
-   "score": 7,
-   "premiere_detection": "2026-12-17T12:53:18+00:00"
-  },
-  {
-   "id": "hellowork-86586802",
-   "source": "HelloWork",
-   "titre": "Poseur d'Adhésifs Covering H/F Initial RH",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86586802.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "adhésif",
-    "covering"
-   ],
-   "score": 6,
-   "premiere_detection": "2026-12-17T12:53:18+00:00"
-  },
-  {
-   "id": "profilculture-503758",
-   "source": "ProfilCulture",
-   "titre": "PTA - Contrôleur.se de gestion France Télévisions Paris 15e Audiovisuel CDI 17/12/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/pta-controleur-gestion-503758.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "audiovisuel"
-   ],
-   "score": 3,
-   "premiere_detection": "2026-12-17T12:53:18+00:00"
   }
  ]
 }
