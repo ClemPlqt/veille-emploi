@@ -1,11 +1,31 @@
 {
- "genere_le": "2026-12-24T01:51:45+00:00",
+ "genere_le": "2026-12-24T08:45:07+00:00",
  "nb_offres": 32,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}",
   "ProfilCulture : aucune offre reconnue sur https://www.profilculture.com/annonce/index/liste/contrat/cdd-2/secteur/audiovisuel-multimedia-edition-presse-communication-patrimoine-politique-culturelle-art-design-architecture-1-2-3-5-6/page/3 (structure de page changée ?)"
  ],
  "offres": [
+  {
+   "id": "profilculture-504073",
+   "source": "ProfilCulture",
+   "titre": "Chargé·e de projet diffusion Ardèche Images Lussas (07) Audiovisuel CDI Temps partiel Au plus vite 24/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/charge-projet-diffusion-504073.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-24T08:45:07+00:00"
+  },
   {
    "id": "profilculture-504063",
    "source": "ProfilCulture",
@@ -648,27 +668,6 @@
    ],
    "score": 3,
    "premiere_detection": "2026-12-17T12:53:18+00:00"
-  },
-  {
-   "id": "hellowork-83400694",
-   "source": "HelloWork",
-   "titre": "Poseur d'Enseignes et Signalétique H/F KIPCOM",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.hellowork.com/fr-fr/emplois/83400694.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "signalétique",
-    "enseigne"
-   ],
-   "score": 5,
-   "premiere_detection": "2026-12-17T05:42:17+00:00"
   }
  ]
 }
