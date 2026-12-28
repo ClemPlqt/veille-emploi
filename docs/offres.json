@@ -1,11 +1,31 @@
 {
- "genere_le": "2026-12-28T10:20:50+00:00",
- "nb_offres": 22,
+ "genere_le": "2026-12-28T21:07:08+00:00",
+ "nb_offres": 23,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}",
   "ProfilCulture : aucune offre reconnue sur https://www.profilculture.com/annonce/index/liste/contrat/cdd-2/secteur/audiovisuel-multimedia-edition-presse-communication-patrimoine-politique-culturelle-art-design-architecture-1-2-3-5-6/page/3 (structure de page changée ?)"
  ],
  "offres": [
+  {
+   "id": "profilculture-504138",
+   "source": "ProfilCulture",
+   "titre": "Chargé.e de production Petit à petit production Paris 20e Audiovisuel CDD 15 janvier 2027 28/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/charge-production-504138.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "audiovisuel"
+   ],
+   "score": 3,
+   "premiere_detection": "2026-12-28T21:07:08+00:00"
+  },
   {
    "id": "profilculture-504118",
    "source": "ProfilCulture",
@@ -174,6 +194,27 @@
    "premiere_detection": "2026-12-22T20:49:18+00:00"
   },
   {
+   "id": "profilculture-503815",
+   "source": "ProfilCulture",
+   "titre": "Technicien.ne / Régisseur.se son Cultplace - La Petite Halle Paris 19e Spectacle vivant Edition • Presse • Communication CDD 1 an évolutif Dès que possible 28/12/26",
+   "employeur": "",
+   "lieu": "",
+   "contrat": "",
+   "salaire": "",
+   "heures": "",
+   "publiee": "",
+   "url": "https://www.profilculture.com/annonce/technicien-regisseur-son-503815.html",
+   "texte": "",
+   "permis": "",
+   "salaire_annuel_est": null,
+   "motifs": [
+    "régisseur",
+    "technicien"
+   ],
+   "score": 5,
+   "premiere_detection": "2026-12-22T20:49:18+00:00"
+  },
+  {
    "id": "profilculture-503817",
    "source": "ProfilCulture",
    "titre": "Chargé.e de médiation, de la diffusion et du développement des publics Association Atmosphères – Valenciennes Valenciennes (59) Événementiel Audiovisuel CDD 9 mois Février 2027 18/12/26",
@@ -190,27 +231,6 @@
    "motifs": [
     "audiovisuel",
     "événementiel"
-   ],
-   "score": 5,
-   "premiere_detection": "2026-12-22T20:49:18+00:00"
-  },
-  {
-   "id": "profilculture-503815",
-   "source": "ProfilCulture",
-   "titre": "Technicien.ne / Régisseur.se son Cultplace - La Petite Halle Paris 19e Spectacle vivant Edition • Presse • Communication CDD 1 an évolutif Dès que possible 18/12/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/technicien-regisseur-son-503815.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "régisseur",
-    "technicien"
    ],
    "score": 5,
    "premiere_detection": "2026-12-22T20:49:18+00:00"
