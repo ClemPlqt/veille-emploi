@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-30T01:35:22+00:00",
- "nb_offres": 8,
+ "genere_le": "2026-12-30T16:57:40+00:00",
+ "nb_offres": 7,
  "erreurs": [
   "France Travail : jeton refusé (400) {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}",
   "ProfilCulture : aucune offre reconnue sur https://www.profilculture.com/annonce/index/liste/contrat/cdd-2/secteur/audiovisuel-multimedia-edition-presse-communication-patrimoine-politique-culturelle-art-design-architecture-1-2-3-5-6/page/3 (structure de page changée ?)"
@@ -147,27 +147,6 @@
    ],
    "score": 3,
    "premiere_detection": "2026-12-24T08:45:07+00:00"
-  },
-  {
-   "id": "profilculture-504063",
-   "source": "ProfilCulture",
-   "titre": "Chargé·e de production logistique Association Bowidel Trélivan (22) Spectacle vivant Événementiel CDI Dès que possible 23/12/26",
-   "employeur": "",
-   "lieu": "",
-   "contrat": "",
-   "salaire": "",
-   "heures": "",
-   "publiee": "",
-   "url": "https://www.profilculture.com/annonce/charge-production-logistique-504063.html",
-   "texte": "",
-   "permis": "",
-   "salaire_annuel_est": null,
-   "motifs": [
-    "événementiel",
-    "logistique"
-   ],
-   "score": 3,
-   "premiere_detection": "2026-12-23T15:45:02+00:00"
   }
  ]
 }
